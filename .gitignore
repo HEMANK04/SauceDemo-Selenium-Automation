@@ -1,0 +1,9 @@
+target/
+test-output/
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+screenshots/*.png
+bin/
